@@ -39,8 +39,8 @@ Every member reviewed the whole project and can explain all of its parts.
 
 ## Use of generative AI
 
-Generative AI (Claude, Anthropic) was used to draft the initial code, parts
-of the paper text and the presentation slides. The group divided, reviewed,
-tested and committed the code, ran all experiments reported in the paper on
-our own machine, checked every number and reference against the results and
-sources, and remains fully responsible for the content.
+Generative AI (Claude, Anthropic) was used to draft the initial code and parts
+of the paper text. 
+The group divided, reviewed, tested and committed the code, ran all experiments 
+reported in the paper on our own machine, checked every number and reference 
+against the results and sources, and remains fully responsible for the content.

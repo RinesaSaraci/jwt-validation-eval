@@ -231,8 +231,8 @@ HS256 mode. By comparison, C0 accepted 22 invalid tokens in RS256 mode and 21
 in HS256 mode. C2 rejected both valid test tokens because they carry an `aud` claim and no
 expected audience was configured.
 
-For C5, the mean validation time for the mixed workload was 89.69 µs per token
-with RS256 and 42.50 µs with HS256. Timing depends on the machine and
+For C5, the mean validation time for the mixed workload was 85.43 µs per token
+with RS256 and 45.78 µs with HS256 (run of 18.12.2026). Timing depends on the machine and
 environment; see the [timing results](./results/timing.json). The full
 [decision matrix](./results/summary.json), [outcome figure](./results/paper/fig_outcomes.pdf),
 and [timing figure](./results/paper/fig_timing.pdf) are also available.
@@ -244,7 +244,8 @@ labelled tokens. Signature and algorithm attacks were rejected by every
 configuration that verifies signatures, but claim errors were not: the library
 default rejected all valid tokens, and disabling the audience check let 9 of 24
 invalid tokens through. An explicit RFC 8725 configuration accepted 2, and two
-application-level checks reduced this to 0, at about 4% extra validation time.
+application-level checks reduced this to 0, at about 3% extra validation time
+with RS256 (about 5 µs, or 12–14%, with the faster HS256 check).
 
 ## Environment of the reported run
 

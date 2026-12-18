@@ -14,84 +14,84 @@
   "modes": {
     "RS256": {
       "C0": {
-        "valid_mean_us": 48.932932,
-        "valid_sd_us": 4.08338784683285,
-        "mixed_mean_us": 40.842918269230765,
-        "mixed_sd_us": 1.4493384077250708
+        "valid_mean_us": 45.571168,
+        "valid_sd_us": 1.0100070216785622,
+        "mixed_mean_us": 39.82040576923077,
+        "mixed_sd_us": 0.5273161499209519
       },
       "C1": {
-        "valid_mean_us": 157.539978,
-        "valid_sd_us": 9.068312047772359,
-        "mixed_mean_us": 126.419275,
-        "mixed_sd_us": 2.136046461922539
+        "valid_mean_us": 146.376368,
+        "valid_sd_us": 1.2458959851073694,
+        "mixed_mean_us": 126.25818461538461,
+        "mixed_sd_us": 5.391187279031285
       },
       "C2": {
-        "valid_mean_us": 107.638666,
-        "valid_sd_us": 1.7398490108448417,
-        "mixed_mean_us": 86.12685,
-        "mixed_sd_us": 2.5533353152431286
+        "valid_mean_us": 128.987852,
+        "valid_sd_us": 28.054982789148088,
+        "mixed_mean_us": 83.88575576923077,
+        "mixed_sd_us": 0.7836479073263526
       },
       "C3": {
-        "valid_mean_us": 106.38704,
-        "valid_sd_us": 2.6441176767055343,
-        "mixed_mean_us": 85.62446442307693,
-        "mixed_sd_us": 1.4619757612703286
+        "valid_mean_us": 105.221728,
+        "valid_sd_us": 0.6082990855163274,
+        "mixed_mean_us": 86.83103942307693,
+        "mixed_sd_us": 6.300283803200629
       },
       "C4": {
-        "valid_mean_us": 113.294572,
-        "valid_sd_us": 3.094594900779242,
-        "mixed_mean_us": 89.34009903846155,
-        "mixed_sd_us": 3.158357553809654
+        "valid_mean_us": 110.799716,
+        "valid_sd_us": 1.4550536729558194,
+        "mixed_mean_us": 86.08809423076923,
+        "mixed_sd_us": 0.42264174867556215
       },
       "C5": {
-        "valid_mean_us": 117.732764,
-        "valid_sd_us": 6.587173931066007,
-        "mixed_mean_us": 89.68738365384615,
-        "mixed_sd_us": 3.2858968418245897
+        "valid_mean_us": 109.33657,
+        "valid_sd_us": 0.916607697945711,
+        "mixed_mean_us": 85.42632115384615,
+        "mixed_sd_us": 0.33320918303143604
       },
       "C4k": {
-        "valid_mean_us": 80.942566,
-        "valid_sd_us": 0.9490109874109309,
-        "mixed_mean_us": 66.11343076923077,
-        "mixed_sd_us": 0.9949451882251195
+        "valid_mean_us": 80.10089,
+        "valid_sd_us": 0.667533302456808,
+        "mixed_mean_us": 64.96530576923077,
+        "mixed_sd_us": 0.39379235169266985
       }
     },
     "HS256": {
       "C0": {
-        "valid_mean_us": 28.654334,
-        "valid_sd_us": 0.44309199897989615,
-        "mixed_mean_us": 27.782837999999998,
-        "mixed_sd_us": 0.6809118165584205
+        "valid_mean_us": 28.12274,
+        "valid_sd_us": 0.3760937675042695,
+        "mixed_mean_us": 27.291532,
+        "mixed_sd_us": 0.18857170312053148
       },
       "C1": {
-        "valid_mean_us": 72.27666,
-        "valid_sd_us": 4.23181945359466,
-        "mixed_mean_us": 65.434888,
-        "mixed_sd_us": 1.286235053417528
+        "valid_mean_us": 68.537304,
+        "valid_sd_us": 0.4027079763357621,
+        "mixed_mean_us": 64.264654,
+        "mixed_sd_us": 0.6784573650274542
       },
       "C2": {
-        "valid_mean_us": 50.16592,
-        "valid_sd_us": 4.489070280076563,
-        "mixed_mean_us": 40.158223,
-        "mixed_sd_us": 0.5065489391087723
+        "valid_mean_us": 47.601164,
+        "valid_sd_us": 1.3460174618580059,
+        "mixed_mean_us": 40.132462,
+        "mixed_sd_us": 0.4183196133952024
       },
       "C3": {
-        "valid_mean_us": 63.25077,
-        "valid_sd_us": 15.921216017347557,
-        "mixed_mean_us": 50.017002,
-        "mixed_sd_us": 6.1318344921543115
+        "valid_mean_us": 45.488774,
+        "valid_sd_us": 0.45707297380420636,
+        "mixed_mean_us": 40.287886,
+        "mixed_sd_us": 0.5218522683714653
       },
       "C4": {
-        "valid_mean_us": 75.99453199999999,
-        "valid_sd_us": 15.610397028565288,
-        "mixed_mean_us": 44.759431,
-        "mixed_sd_us": 3.871742280209978
+        "valid_mean_us": 66.517004,
+        "valid_sd_us": 17.449689530642214,
+        "mixed_mean_us": 45.101808,
+        "mixed_sd_us": 2.898995335636124
       },
       "C5": {
-        "valid_mean_us": 51.29473,
-        "valid_sd_us": 1.1194240841214331,
-        "mixed_mean_us": 42.501021,
-        "mixed_sd_us": 0.5173104132905996
+        "valid_mean_us": 52.208836000000005,
+        "valid_sd_us": 2.562395705165168,
+        "mixed_mean_us": 45.782689,
+        "mixed_sd_us": 3.621003103722166
       }
     }
   }
